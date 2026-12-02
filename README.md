@@ -1,21 +1,31 @@
-# Hi there 👋
+## Noureldin Shaban
 
-I'm a cybersecurity researcher and bug bounty hunter passionate about uncovering vulnerabilities and developing reconnaissance tools.
+Security researcher and bug bounty hunter focused on web, API and AI-application security. AI & Cybersecurity student at KFUPM.
 
-- 🔍 I maintain **AutoHunting**, a modular Go-based reconnaissance framework for automating subdomain discovery, port scanning, service fingerprinting, and more.
-- 📘 I curate **Go Syntax & Notes** – a collection of Go language snippets and patterns tailored for building security tools.
-- 🕵️ I hunt for vulnerabilities across web applications, APIs, and infrastructure, and share my findings through write-ups and open-source contributions.
-- 🌱 Currently learning advanced Go patterns, cloud security, and exploring new recon techniques.
+Since 2024, I have reported **70+ security vulnerabilities** to international and local companies, including WordPress, OpenAI (ChatGPT), Shopify, Code.org, Zain, stc and flynas, through HackerOne, Bugcrowd and bugbounty.sa.
 
-## 🌟 Highlights
+### Highlights
 
-- Developed custom enumeration modules integrated into my recon tool.
-- Discovered and responsibly disclosed vulnerabilities in several platforms.
-- Active participant in bug bounty programs and CTF competitions.
+- **CVE-2026-136610**: unauthenticated stored XSS in the Pixeline's Email Protector WordPress plugin
+- Full account takeover in a major telecom app by bypassing OTP on login and password reset ([write-up](https://medium.com/@eldeennoor207/from-an-otp-race-condition-to-zero-interaction-account-takeover-2a95bde82181))
+- Organization admin-panel access and employee data exposure in OpenAI Codex
+- Office security-warning bypass reported to Microsoft (MSRC), which led me to build [Peephole](https://github.com/0xNoureldin/peephole)
+- Best Executable Project, 2nd Computing Expo at KFUPM, for [Network Reconnaissance](https://github.com/0xNoureldin/Network_Reconnaissance)
 
-## 💌 Get in touch
+### Tools I build
 
-- Email: noureldinfarhana@gmail.com
-- LinkedIn: https://www.linkedin.com/in/noureldin-shaban-20176b240
+| Project | What it does |
+|---|---|
+| [AutoHunting](https://github.com/0xNoureldin/AutoHunting) | Go toolkit that automates bug bounty recon: subdomains, virtual hosts, ports, URLs and JavaScript secrets, chained into one resumable command (`oneclick`) |
+| [Peephole](https://github.com/0xNoureldin/peephole) | In-browser safety check for Office, PDF and RTF files: finds macros, scripts and silent web requests, with no upload. [Try it](https://pe3phole.vercel.app) |
+| [Network Reconnaissance](https://github.com/0xNoureldin/Network_Reconnaissance) | Recon dashboard with Go tools: ASN or CIDR to hosts, port scanning, findings and exportable reports, with optional local-AI report writing |
+| [GoLearning](https://github.com/0xNoureldin/GoLearning) | Go syntax, notes and patterns for building security tools |
 
-Thanks for visiting!
+### Teaching & certifications
+
+- Instructor, Web Hacking Bootcamp, KFUPM Computer Club
+- Hack The Box Web Penetration Tester Path · Red Nexus Advanced Bug Bounty Secrets · Red Nexus Red Teaming & Ethical Hacking
+
+### Contact
+
+noureldinfarhana@gmail.com · [LinkedIn](https://www.linkedin.com/in/noureldin-shaban-20176b240) · [Medium](https://medium.com/@eldeennoor207)
